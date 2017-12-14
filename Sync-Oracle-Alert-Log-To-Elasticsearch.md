@@ -15,3 +15,6 @@ exec sync_admin.DBMS_SYNC_ADMIN.CREATE_SYNC('SYS','ALERT_LOG','select ORIGINATIN
 exec es_handler.RUN_SYNC('ALERT_LOG','TC');
 ```
 
+
+
+
