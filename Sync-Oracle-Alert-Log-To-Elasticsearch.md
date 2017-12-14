@@ -1,3 +1,5 @@
+Sync Admin is Supported on Oracle 12.X
+
 ### Examples:
 
 ## Sync Oracle* Alert Log to Elasticsearch: 
